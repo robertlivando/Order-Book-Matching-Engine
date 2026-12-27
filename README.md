@@ -33,9 +33,20 @@ Directories and files will be introduced as needed.
 
 ## Tooling
 
-- C++17
+- C++23
 - Clang
 - CMake
 - VS Code
 
-Build, test, and debugging instructions will be documented once verified.
+## Build and run
+
+The current development environment is macOS on Apple Silicon, using
+Clang, C++23, and CMake.
+
+Run these commands from the project root:
+
+```sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug
+cmake --build build
+./build/obme_demo
+```
